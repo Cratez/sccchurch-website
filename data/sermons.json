@@ -1,8 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-23T02:06:35.045Z",
+  "generatedAt": "2026-11-30T03:03:45.786Z",
   "streamsUrl": "https://www.youtube.com/@southclackamascommunitychu1171/streams",
   "recent": [
+    {
+      "videoId": "5U6aAz2anKQ",
+      "url": "https://www.youtube.com/watch?v=5U6aAz2anKQ",
+      "thumbnail": "https://i.ytimg.com/vi/5U6aAz2anKQ/hqdefault.jpg",
+      "date": "2026-11-29",
+      "youtubeTitle": "SCCC 11/29/2026",
+      "title": null,
+      "live": false,
+      "summary": null,
+      "sermon": null
+    },
     {
       "videoId": "pT10xU8L1Bg",
       "url": "https://www.youtube.com/watch?v=pT10xU8L1Bg",
@@ -64,25 +75,6 @@
         "passage": "II Thessalonians 1:6-9",
         "notesUrl": "https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvYy84ZjhmMmRiODU3YTE0MDhmL0lnQ2kxeElYcjBoTlNMSEo5am8zVVdIUkFacUM0ZXltUzg0WElsVElsanNicmM0P2U9MGcwSXVi&id=8F8F2DB857A1408F!s84fc81f027374ff28a32139914566913&cid=8F8F2DB857A1408F",
         "audioUrl": "https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvYy84ZjhmMmRiODU3YTE0MDhmL0lnQ2kxeElYcjBoTlNMSEo5am8zVVdIUkFacUM0ZXltUzg0WElsVElsanNicmM0P2U9MGcwSXVi&id=8F8F2DB857A1408F!scf8b2028c4f143a091b8fce67516dbea&cid=8F8F2DB857A1408F"
-      }
-    },
-    {
-      "videoId": "6zuVPimQvxU",
-      "url": "https://www.youtube.com/watch?v=6zuVPimQvxU",
-      "thumbnail": "https://i.ytimg.com/vi/6zuVPimQvxU/hqdefault.jpg",
-      "date": "2026-10-18",
-      "youtubeTitle": "SCCC 10/18/2026",
-      "title": null,
-      "live": false,
-      "summary": null,
-      "sermon": {
-        "seriesId": "second-thessalonians",
-        "seriesTitle": "Second Thessalonians",
-        "number": "1",
-        "title": null,
-        "passage": null,
-        "notesUrl": "https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvYy84ZjhmMmRiODU3YTE0MDhmL0lnQ2kxeElYcjBoTlNMSEo5am8zVVdIUkFacUM0ZXltUzg0WElsVElsanNicmM0P2U9MGcwSXVi&id=8F8F2DB857A1408F!s0b98c7cf0e9147ec936a9cf23c02b9b7&cid=8F8F2DB857A1408F",
-        "audioUrl": "https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvYy84ZjhmMmRiODU3YTE0MDhmL0lnQ2kxeElYcjBoTlNMSEo5am8zVVdIUkFacUM0ZXltUzg0WElsVElsanNicmM0P2U9MGcwSXVi&id=8F8F2DB857A1408F!s23999017897f41e2bf08eb357e7e8bab&cid=8F8F2DB857A1408F"
       }
     }
   ],
