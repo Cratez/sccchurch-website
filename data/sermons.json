@@ -1,8 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T02:57:36.749Z",
+  "generatedAt": "2026-12-14T09:47:38.990Z",
   "streamsUrl": "https://www.youtube.com/@southclackamascommunitychu1171/streams",
   "recent": [
+    {
+      "videoId": "XzeKi8vDBNk",
+      "url": "https://www.youtube.com/watch?v=XzeKi8vDBNk",
+      "thumbnail": "https://i.ytimg.com/vi/XzeKi8vDBNk/hqdefault.jpg",
+      "date": "2026-12-13",
+      "youtubeTitle": "SCCC 12/13/2026",
+      "title": null,
+      "live": false,
+      "summary": null,
+      "sermon": null
+    },
     {
       "videoId": "9SL0vuThQnw",
       "url": "https://www.youtube.com/watch?v=9SL0vuThQnw",
@@ -53,17 +64,6 @@
       "thumbnail": "https://i.ytimg.com/vi/-VIxEVeL9zA/hqdefault.jpg",
       "date": "2026-11-08",
       "youtubeTitle": "SCCC 11/08/2026",
-      "title": null,
-      "live": false,
-      "summary": null,
-      "sermon": null
-    },
-    {
-      "videoId": "YCrE3nEzLB0",
-      "url": "https://www.youtube.com/watch?v=YCrE3nEzLB0",
-      "thumbnail": "https://i.ytimg.com/vi/YCrE3nEzLB0/hqdefault.jpg",
-      "date": "2026-11-01",
-      "youtubeTitle": "SCCC 11/01/2026 - Celebration of Life for Andrew \"Andy\" Thornton",
       "title": null,
       "live": false,
       "summary": null,
